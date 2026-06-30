@@ -56,8 +56,8 @@ ExecStart={{ env_path }}/agave-validator \
 --shred-receiver-address ${SHRED_RECEIVER_ADDR} \
 {% endif %}
 --expected-shred-version {{ expected_shred_version }} \
---experimental-retransmit-xdp-cpu-cores 1 \
---experimental-retransmit-xdp-zero-copy \
+--xdp-cpu-cores 1 \
+--xdp-zero-copy \
 --experimental-poh-pinned-cpu-core 10
 
 [Install]
