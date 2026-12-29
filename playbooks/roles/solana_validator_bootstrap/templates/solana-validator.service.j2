@@ -57,8 +57,7 @@ ExecStart={{ env_path }}/agave-validator \
 {% endif %}
 --expected-shred-version {{ expected_shred_version }} \
 --xdp-cpu-cores 1 \
---xdp-zero-copy \
---poh-pinned-cpu-core 10
+--xdp-zero-copy
 
 [Install]
 WantedBy=multi-user.target
