@@ -23,8 +23,8 @@ Environment="BAM_URL={{ jito_bam_url }}"
 Environment="SHRED_RECEIVER_ADDR={{ jito_receiver_addr }}"
 {% endif %}
 ExecStart={{ env_path }}/agave-validator \
---full-snapshot-interval-slots 100000 \
---snapshot-interval-slots 4000 \
+--full-snapshot-interval-slots 200000 \
+--snapshot-interval-slots 1000 \
 --identity {{ secrets_path }}/validator-keypair.json \
 --vote-account {{ vote_account_pubkey }} \
 --rpc-port {{ solana_rpc_port }} \
